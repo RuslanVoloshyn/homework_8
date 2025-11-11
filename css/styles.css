@@ -1,0 +1,115 @@
+@import url(./reset.css);
+
+body {
+    font-family: 'Lato', sans-serif;
+    background-color: #cecece;
+}
+
+header {
+    padding: 45px 0;
+}
+
+.container {
+    min-width: 1200px;
+    margin: 0 auto;
+    padding: 0 30px;
+}
+
+.logo {
+    min-width: 124px;
+    height: 44px;
+}
+
+p {
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.bg-wrapper {
+    background-image: url('../images/webp_flower-r.webp');
+    background-repeat: no-repeat;
+    background-size: contain;
+    background-position: 102% 0;
+    height: 400px;
+}
+
+.bg-wrapper h1 {
+    text-transform: uppercase;
+    text-align: center;
+}
+
+.content {
+    width: 100%;
+}
+
+.content-img {
+    width: 20%;
+    display: inline-block;
+}
+
+.content-img img {
+    min-width: 100px;
+}
+
+.content-img p {
+    display: inline-block;
+    text-align: center;
+}
+
+.content-img2 {
+    display: inline-block;
+    min-width: 486px;
+    margin-left: 390px;
+}
+
+.content-img2 img {
+    border-radius: 35px;
+}
+
+.section {
+    margin-bottom: 15px;
+}
+
+.section-content__one,
+.section-content__two {
+    display: inline-block;
+}
+
+.section-content__one img {
+    width: 50%;
+}
+
+.section-content__two img {
+    border-radius: 46px;
+    margin-left: 370px;
+    min-width: 600px;
+    margin-bottom: 10px;
+}
+
+.section-content__two p {
+    margin-left: 390px;
+}
+
+.block {
+    padding-bottom: 25px;
+}
+
+.block p {
+    margin-bottom: 25px;
+    text-align: center;
+}
+
+[class*='block__'] {
+    margin-left: 31px;
+    display: inline-block;
+    width: 31.333%;
+}
+
+.block__one:first-of-type {
+    margin-left: 0;
+}
+
+[class*='block__'] img {
+    border-radius: 53px;
+    vertical-align: top;
+}

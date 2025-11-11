@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="uk">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <meta http-equiv="X-UA-Compatible" content="ie=edge" />
+        <title>Homeworks 8</title>
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+        <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&display=swap" rel="stylesheet" />
+        <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800&display=swap" rel="stylesheet" />
+        <link rel="stylesheet" href="./css/styles.css" />
+    </head>
+
+    <body>
+        <header>
+            <div class="container">
+                <img class="logo" src="./images/logo.svg" alt="logo" title="SVG" />
+            </div>
+        </header>
+        <main>
+            <div class="bg-wrapper">
+                <div class="container">
+                    <div class="content">
+                        <div class="content-img">
+                            <picture>
+                                <source srcset="./images/webp_link.webp" type="image/webp" />
+                                <img src="./images/link.png" alt="image" />
+                            </picture>
+                            <p>png webp</p>
+                        </div>
+                        <div class="content-img2">
+                            <!-- експермент знаю що не пітримується браузером сафарі -->
+                            <img
+                                srcset="./images/image.webp 1x ./images/image2x.webp 2x, ./images/image3x.webp 3x"
+                                src="./images/image.webp"
+                                alt="image"
+                            />
+                            <p>jpeg webp</p>
+                        </div>
+                        <div class="section">
+                            <div class="section-content__one">
+                                <picture>
+                                    <source
+                                        srcset="
+                                            ./images/flower-l.webp        1x,
+                                            ./images/VERT_flower-l2x.webp 2x,
+                                            ./images/VERT_flower-l3x.webp 3x
+                                        "
+                                        type="image/webp"
+                                    />
+                                    <img src="./images/flower-png.png" alt="image" />
+                                </picture>
+                                <p>png webp</p>
+                            </div>
+                            <div class="section-content__two">
+                                <picture>
+                                    <source
+                                        srcset="
+                                            ./images/Rectangle.webp   1x,
+                                            ./images/Rectangle2x.webp 2x,
+                                            ./images/Rectangle3x.webp 3x
+                                        "
+                                        type="image/webp"
+                                    />
+                                    <img src="./images/Rectangle-standart.jpg" alt="image" />
+                                </picture>
+                                <p>jpeg webp</p>
+                            </div>
+                        </div>
+                        <div class="block">
+                            <p>jpeg avif</p>
+                            <div class="block__one">
+                                <picture>
+                                    <source
+                                        srcset="./images/yoga.avif 1x, ./images/yoga2x.avif 2x, ./images/yoga3x.avif 3x"
+                                        type="image/avif"
+                                    />
+                                    <img src="./images/Rectangle-standart.jpg" alt="image" />
+                                </picture>
+                            </div>
+                            <div class="block__two">
+                                <picture>
+                                    <source
+                                        srcset="
+                                            ./images/practice.avif   1x,
+                                            ./images/practice2x.avif 2x,
+                                            ./images/practice3x.avif 3x
+                                        "
+                                        type="image/avif"
+                                    />
+                                    <img src="./images/practice-j.jpg" alt="image" />
+                                </picture>
+                            </div>
+                            <div class="block__three">
+                                <picture>
+                                    <source
+                                        srcset="
+                                            ./images/practiceI1.avif  1x,
+                                            ./images/practiceI2x.avif 2x,
+                                            ./images/practiceI3x.avif 3x
+                                        "
+                                        type="image/avif"
+                                    />
+                                    <img src="./images/practicel-j.jpg" alt="image" />
+                                </picture>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+        <footer></footer>
+    </body>
+</html>
